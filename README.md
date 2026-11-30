@@ -12,7 +12,7 @@ I build GPU rendering and real-time software, measure and de-risk new techniques
 - Stack TLAS with stackless AABB BLAS, Gaussian Splat primitives
 - Technical details, more benchmarks, and build instructions [here](https://github.com/BCaven/OfflineRaytracingGPU/#implementation-details-and-performance-considerations)
 
-**[Game engine](https://bcaven.github.io/?content=GameEngine.html)**: sandbox for testing real-time lighting techniques.
+**[Game engine](hhttps://github.com/BCaven/GameEngine)**: sandbox for testing real-time lighting techniques.
 
 ## Previous work
 - **[Notre Dame Studios virtual production](https://bcaven.github.io/?content=ND_Studios_VirtProd.html)** – built the university's first real-time virtual production capability (Unreal Engine 5, stYpe tracking, custom C++ integrations)
