@@ -24,6 +24,6 @@ Looking for GPU and rendering engineering or research roles.
 
 **Tools:** C++, Slang, Vulkan, Unreal Engine 5, GLSL, OpenGL, Nsight Graphics, LibTorch
 
-# Fun side projects:
+## Fun side projects:
 - **[OuraRings](https://github.com/BCaven/OuraVisualization)**: Sleep and Activity data visualization.
 - **[Elgato Light Controller](https://github.com/BCaven/elgato-light-controller)**: Hub for Elgato light strips.
